@@ -1,0 +1,81 @@
+
+.humidity-active {
+background-color: #4fc3f7;
+}
+.humidity-active:hover {
+background-color: #4fc3f7;
+}
+.humidity-inactive {
+background-color: #4fc3f7;
+}
+
+.humidity-inactive:hover {
+background-color: #4fc3f7;
+color: #000;
+}
+.humidity-txt {
+color: #4fc3f7;
+
+}
+
+.wind-active {
+background-color: #e0f2f1;
+color: #000;
+}
+.wind-active:hover {
+background-color: #e0f2f1;
+color: #000;
+}
+.wind-inactive {
+background-color: #e0f2f1;
+}
+.wind-inactive:hover {
+background-color: #e0f2f1;
+color: #000;
+}
+.wind-txt {
+color: #e0f2f1;
+}
+.rainfall-active:hover {
+background-color: #4fc3f7;
+}
+.rainfall-active {
+background-color: #4fc3f7;
+}
+.rainfall-inactive {
+background-color: #4fc3f7;
+}
+
+.rainfall-inactive:hover {
+background-color: #4fc3f7;
+color: #000;
+}
+.rainfall-inactive {
+color: #4fc3f7;
+}
+
+.temp-active {
+background-color: #ffcc00;
+}
+.temp-active:hover {
+   background-color: #ffcc00;
+   }
+.temp-inactive {
+background-color: #ffcc00;
+}
+.temp-inactive:hover {
+background-color: #ffcc00;
+color: #000;
+}
+.temp-txt {
+color: #ffcc00;
+}
+.primary-active {
+background-color: #0066ff;
+}
+.primary-inactive:hover {
+background-color: #0066ff;
+}
+body { 
+   background-image: url();
+}

@@ -1,0 +1,254 @@
+.Bg-darken {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(244, 241, 241, 0.9);
+  z-index: 1;
+  overflow-x: auto;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  color: rgb(7, 7, 7);
+  overflow-x: hidden;
+}
+
+/* Custom Dark Navy Blue Theme for Bootstrap */
+[data-bs-theme="dark"] {
+  /* Main background color: Dark Navy Blue */
+  --bs-body-bg: #040d1bff;
+  /* Main text color: Light grey/white for contrast */
+  --bs-body-color: #F8F9FA;
+
+  /* Secondary background: Slightly different navy for component surfaces like cards, modals, etc. */
+  --bs-secondary-bg: #091726ff;
+
+  /* Link color: Can use a lighter blue for readability */
+  --bs-link-color: #64FFDA;
+  --bs-link-hover-color: #79FFEB;
+
+  /* Optional: Adjusting the 'dark' theme color which is used for utilities like .bg-dark */
+  --bs-dark-rgb: 4, 13, 27;
+  /* RGB equivalent of #0A192F for utility classes */
+
+  --bs-tertiary-bg: #040d1bff;
+  /* A slightly lighter navy to ensure a subtle contrast */
+  --bs-tertiary-bg-rgb: 10, 25, 47;
+
+  /*header intro*/
+  .Bg-darken {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.479);
+    z-index: 1;
+    overflow-x: auto;
+  }
+
+  .content {
+    position: relative;
+    z-index: 2;
+    color: white;
+    overflow-x: hidden;
+  }
+
+  @media (min-width: 502px) {
+    .gradient-fade {
+      color: #fff;
+    }
+
+    .gradient-fade::before {
+      -webkit-mask-image: linear-gradient(to right, transparent, black 90%);
+      mask-image: linear-gradient(to right, transparent, black 90%);
+    }
+  }
+
+
+
+}
+/* ov*/
+.fadeOvBackground {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1.5rem;
+  /* keep your rounded corners */
+}
+
+/* Background layer */
+.fadeOvBackground::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url(../resources/sunBlur.png);
+  background-size: cover;
+  background-position: center;
+  z-index: 0;
+  transition: opacity 0.5s ease;
+}
+
+/* Keep text/content above the background */
+.fadeOvBackground>* {
+  position: relative;
+  z-index: 1;
+}
+
+
+
+/*temp*/
+.fadeTempBackground {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1.5rem;
+  /* keep your rounded corners */
+}
+
+/* Background layer */
+.fadeTempBackground::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url(../resources/sunBlur.png);
+  background-size: cover;
+  background-position: center;
+  z-index: 0;
+  transition: opacity 0.5s ease;
+}
+
+/* Keep text/content above the background */
+.fadeTempBackground>* {
+  position: relative;
+  z-index: 1;
+}
+
+/*humidity*/
+.fadeHumidBackground {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1.5rem;
+  /* keep your rounded corners */
+}
+
+/* Background layer */
+.fadeHumidBackground::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url(../resources/humiBlur.png);
+  background-size: cover;
+  background-position: center;
+  z-index: 0;
+  transition: opacity 0.5s ease;
+}
+
+/* Keep text/content above the background */
+.fadeHumidBackground>* {
+  position: relative;
+  z-index: 1;
+}
+
+
+
+/*wind*/
+.fadeWindBackground {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1.5rem;
+  /* keep your rounded corners */
+}
+
+/* Background layer */
+.fadeWindBackground::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url(../resources/windBlur.png);
+  background-size: cover;
+  background-position: center;
+  z-index: 0;
+  transition: opacity 0.5s ease;
+}
+
+/* Keep text/content above the background */
+.fadeWindBackground>* {
+  position: relative;
+  z-index: 1;
+}
+
+
+/*rain*/
+.fadeRainBackground {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1.5rem;
+  /* keep your rounded corners */
+}
+
+/* Background layer */
+.fadeRainBackground::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url(../resources/rainBlur.jpg);
+  background-size: cover;
+  background-position: center;
+  z-index: 0;
+  transition: opacity 0.5s ease;
+}
+
+/* Keep text/content above the background */
+.fadeRainBackground>* {
+  position: relative;
+  z-index: 1;
+}
+
+.gradient-fade {
+  color: #000;
+}
+
+/* Fade effect only on background */
+.gradient-fade::before {
+  -webkit-mask-image: linear-gradient(to top, transparent, black 90%);
+  mask-image: linear-gradient(to top, transparent, black 90%);
+}
+
+@media (min-width: 502px) {
+  .gradient-fade {
+    color: #000;
+  }
+
+  .gradient-fade::before {
+    -webkit-mask-image: linear-gradient(to right, transparent, black 90%);
+    mask-image: linear-gradient(to right, transparent, black 90%);
+  }
+}
+
+.horizontal-scroll {
+  /* Set horizontal scrolling */
+  overflow-x: scroll;
+  /* or 'auto' */
+  /* Maintain vertical height and flexbox layout for content */
+  display: flex;
+  white-space: nowrap;
+
+  /* 1. Hide scrollbar for IE/Edge */
+  -ms-overflow-style: none;
+
+  /* 2. Hide scrollbar for Firefox */
+  scrollbar-width: none;
+  /* Reverses the scroll direction */
+  direction: rtl;
+}
+
+/* 3. Hide scrollbar for Chrome, Safari, and Opera */
+.horizontal-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    
